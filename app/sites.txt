@@ -1,0 +1,29 @@
+# --- Доступные (200 OK) ---
+https://google.com
+https://yandex.ru
+http://github.com
+https://habr.com
+https://vk.com
+https://python.org
+
+# --- Вероятные блокировки/ограничения (403/451/Timeout/DPI) ---
+https://telegram.me
+https://instagram.com
+https://facebook.com
+https://twitter.com
+https://openai.com
+http://medium.com
+http://rutracker.org
+https://nnmstatic.is
+https://youtube.com
+# --- Ошибки сервера или специфические статусы ---
+https://httpstat.us
+
+# --- Несуществующие / Ошибки DNS (L4 Error) ---
+https://this-site-does-not-exist-12345.com
+https://papaparara163onthemynack.com
+
+# --- Должна быть проблема с SSL  ---
+https://self-signed.badssl.com
+wrong.host.badssl.com
+expired.badssl.com
